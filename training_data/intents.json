@@ -1,0 +1,148 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey", "good morning", "good afternoon",
+        "good evening", "howdy", "what's up", "sup", "hiya"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What can I do for you?",
+        "Hey! Great to see you. How can I assist?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "goodbye", "see you", "see ya", "later", "quit",
+        "exit", "take care", "farewell"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "See you later! Take care.",
+        "Bye! Feel free to come back anytime."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks", "thank you", "thank you so much", "appreciate it",
+        "that's helpful", "cheers"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!",
+        "Anytime! Let me know if you need anything else."
+      ]
+    },
+    {
+      "tag": "what_is_ai",
+      "patterns": [
+        "what is AI", "what is artificial intelligence", "define AI",
+        "explain AI", "tell me about AI", "what does AI mean"
+      ],
+      "responses": [
+        "Artificial Intelligence (AI) is the simulation of human intelligence in machines programmed to think and learn.",
+        "AI refers to computer systems that can perform tasks that typically require human intelligence, such as reasoning, learning, and problem-solving."
+      ]
+    },
+    {
+      "tag": "what_is_ml",
+      "patterns": [
+        "what is machine learning", "define machine learning",
+        "explain machine learning", "what is ML", "tell me about ML"
+      ],
+      "responses": [
+        "Machine Learning is a subset of AI that enables computers to learn from data and improve their performance without being explicitly programmed.",
+        "ML is the science of getting computers to act without being explicitly programmed. It involves training models on data to make predictions or decisions."
+      ]
+    },
+    {
+      "tag": "what_is_nlp",
+      "patterns": [
+        "what is NLP", "what is natural language processing",
+        "explain NLP", "define NLP"
+      ],
+      "responses": [
+        "Natural Language Processing (NLP) is a branch of AI that deals with the interaction between computers and humans through natural language.",
+        "NLP enables computers to understand, interpret, and generate human language in a meaningful and useful way."
+      ]
+    },
+    {
+      "tag": "what_is_deep_learning",
+      "patterns": [
+        "what is deep learning", "define deep learning",
+        "explain deep learning", "what are neural networks"
+      ],
+      "responses": [
+        "Deep Learning is a subset of machine learning using multi-layered neural networks to learn representations of data.",
+        "Deep learning uses neural networks with many layers to learn complex patterns. It powers image recognition, speech, and language models."
+      ]
+    },
+    {
+      "tag": "bot_identity",
+      "patterns": [
+        "who are you", "what are you", "are you a bot",
+        "are you human", "what is your name", "tell me about yourself"
+      ],
+      "responses": [
+        "I'm an AI Chatbot built with Python! I can answer questions, chat, and assist you.",
+        "I'm your AI assistant. I was built using a progressive chatbot framework in Python."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "help", "what can you do", "how can you help",
+        "what are your features", "show me what you can do"
+      ],
+      "responses": [
+        "I can answer questions about AI, ML, and technology. I can also have a general conversation. Just ask me anything!",
+        "I'm here to help! Ask me about AI, machine learning, NLP, or just say hi and we can chat."
+      ]
+    },
+    {
+      "tag": "weather",
+      "patterns": [
+        "what is the weather", "how is the weather", "weather today",
+        "tell me the weather"
+      ],
+      "responses": [
+        "I don't have access to real-time weather data, but you can check a weather service like weather.com.",
+        "Unfortunately I can't check the weather for you, but a quick search online will help!"
+      ]
+    },
+    {
+      "tag": "time",
+      "patterns": [
+        "what time is it", "what is the current time", "tell me the time"
+      ],
+      "responses": [
+        "I don't have access to real-time clock data, but your device should display the current time.",
+        "I can't check the time directly, but your phone or computer's clock will tell you!"
+      ]
+    },
+    {
+      "tag": "joke",
+      "patterns": [
+        "tell me a joke", "make me laugh", "say something funny",
+        "got any jokes"
+      ],
+      "responses": [
+        "Why did the AI go to school? To improve its neural network! 🤖",
+        "What do you call an AI that sings? A-Dell! 😄",
+        "Why did the machine learning model break up with the dataset? It had too many issues with overfit-ting! 😂"
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "I'm not sure I understand. Could you rephrase that?",
+        "That's an interesting question! I'm still learning. Could you ask differently?",
+        "I don't have an answer for that yet. Try asking something about AI or technology!"
+      ]
+    }
+  ]
+}

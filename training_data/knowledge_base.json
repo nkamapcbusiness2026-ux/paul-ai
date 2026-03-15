@@ -1,0 +1,82 @@
+[
+  {
+    "text": "Artificial Intelligence is the simulation of human intelligence in machines programmed to think, learn, and solve problems.",
+    "topic": "ai"
+  },
+  {
+    "text": "Machine Learning is a subset of AI that enables computers to learn from data without being explicitly programmed.",
+    "topic": "machine_learning"
+  },
+  {
+    "text": "Deep Learning uses multi-layered neural networks to learn representations of data with many levels of abstraction.",
+    "topic": "deep_learning"
+  },
+  {
+    "text": "Natural Language Processing (NLP) is the ability of a computer program to understand and generate human language.",
+    "topic": "nlp"
+  },
+  {
+    "text": "Python is a popular high-level programming language known for its simplicity and readability, widely used in data science and AI.",
+    "topic": "python"
+  },
+  {
+    "text": "A neural network is a series of algorithms that endeavors to recognize underlying relationships in a set of data through a process that mimics the way the human brain operates.",
+    "topic": "neural_networks"
+  },
+  {
+    "text": "Supervised learning is a machine learning paradigm where the model is trained on labeled data.",
+    "topic": "supervised_learning"
+  },
+  {
+    "text": "Unsupervised learning is a type of machine learning that looks for previously undetected patterns in a dataset with no pre-existing labels.",
+    "topic": "unsupervised_learning"
+  },
+  {
+    "text": "Reinforcement learning is an area of ML where an agent learns by interacting with an environment and receiving rewards or penalties.",
+    "topic": "reinforcement_learning"
+  },
+  {
+    "text": "Transfer learning is a research problem in machine learning that focuses on storing knowledge gained while solving one problem and applying it to a different but related problem.",
+    "topic": "transfer_learning"
+  },
+  {
+    "text": "A transformer is a deep learning architecture that relies on the self-attention mechanism, widely used in language models like GPT and BERT.",
+    "topic": "transformers"
+  },
+  {
+    "text": "Large Language Models (LLMs) are AI systems trained on massive amounts of text data to understand and generate human language.",
+    "topic": "llm"
+  },
+  {
+    "text": "FastAPI is a modern, fast Python web framework for building APIs, based on standard Python type hints.",
+    "topic": "fastapi"
+  },
+  {
+    "text": "Docker is a platform for developing, shipping, and running applications in isolated containers.",
+    "topic": "docker"
+  },
+  {
+    "text": "A chatbot is a software application designed to simulate human conversation through text or voice interactions.",
+    "topic": "chatbot"
+  },
+  {
+    "text": "RAG (Retrieval-Augmented Generation) is an AI architecture that retrieves relevant documents and uses them to generate more accurate and grounded responses.",
+    "topic": "rag"
+  },
+  {
+    "text": "Embeddings are vector representations of text that capture semantic meaning, allowing models to understand similarity between pieces of text.",
+    "topic": "embeddings"
+  },
+  {
+    "text": "FAISS (Facebook AI Similarity Search) is a library for efficient similarity search and clustering of dense vectors.",
+    "topic": "faiss"
+  },
+  {
+    "text": "Streamlit is an open-source Python library that makes it easy to create and share beautiful, custom web apps for machine learning and data science.",
+    "topic": "streamlit"
+  },
+  {
+    "text": "LangChain is a framework for developing applications powered by language models, enabling chaining of components for complex AI workflows.",
+    "topic": "langchain"
+  }
+]
